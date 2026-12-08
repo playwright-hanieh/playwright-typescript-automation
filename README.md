@@ -1,6 +1,6 @@
 # QA Technical Assessment
 
-Automated testing project developed for the Mohaymen Automation Test Developer technical assessment.
+Automated testing project demonstrating UI automation, API testing, and performance testing using Playwright, TypeScript, and k6
 
 The project covers three main areas:
 
@@ -83,7 +83,7 @@ The UI automation follows the Page Object Model pattern to separate page interac
 
 **API Documentation:** https://automationexercise.com/api_list
 
-Two API test scenarios were implemented according to the assessment requirements.
+Two API test scenarios were implemented according to the scenario requirements.
 
 ### Scenario 1: Get Products by Polo Brand
 
